@@ -1,0 +1,129 @@
+-------------Saurabh ----------------
+1. Backend Testing  
+1.5. Show Conneting while connecting to device. ----------------------------- [Done]
+2. C Scan Window Switch ----------------------------------------------------- [Done]
+3. Refactor unwanted code.  ------------------------------------------------- [Done]
+4. Reduce freeze time.
+5. Actul c-scan plot 
+6. Defect autosizing and report same as KLMAR.  ------------------------ [Semi-Done]
+7. Reduce database size.
+8. Toggle button for sector scan angle line. -------------------------------- [Done]
+9. Move all processing logic outside viewmodels.
+10. Service Class names to be more meaningful. ------------------------------ [Done]
+11.  Show Connection Status in UI TOP. -------------------------------------- [Done]
+12. Fix bounds on Ascan Page graph. ----------------------------------------- [Done]
+
+
+
+29 Sep
+✅  New Project With Form fill and add to the PDF 30 Sep ---------------- [Done]
+	Gain on ASScan Page Increment and Decrement Button
+	Freeze Time
+	
+30 Sep 4:23 pm
+✅	Asscan Page  Ascan Graph Intraction off. -------------------------------- [Done]
+✅	Sscan Graph Two Button For angle Change --------------------------------- [Done]
+✅	Gain on ASScan Page For Increment and Decrement Button Frontend  -------- [Done]
+	Merge Code
+✅	Variable On L & R Selected by Graph Click ------------------------------- [Done]
+✅	C scan Split for L & R    ----------------------------------------------- [Done]
+	Non Disturbing Warning is Prob encoder Speed in More than 100 mm/sec
+	
+30 Sep 9:00 pm
+	Non Disturbing Warning is Prob encoder Speed in More than 100 mm/sec
+	Merge Code.
+	Freeze Time.
+	Error Handling.
+    Actul c-scan plot.
+	Reduce database size.
+
+
+	
+
+
+------------Octobotics -----------------
+pRIYANSHU
+✅ 	Encoder speed check.                                   Backend 100 mm/s Give warning
+✅ 	New Project With Form fill and add to the PDF          Frontend Done
+✅	Gain for both beamset                                  Backend Done
+✅	Gate for Both Beamset                                  Backend Done
+✅	Centerlized Logging                                    Done
+Encoder Sync in Bscan                                  	   Srisanth Was Busy Today
+Planning For Error Handelling
+
+iSHAN
+1. Verify skip distance threshold for defect.          1/oct
+3. ASan gate mirroring in A/S scan.                    Frontend Done , Backend Left
+
+TODO 
+6. right location of defect on bscan [verify] [Critical]
+7. Delay callibration.
+8. Skip actual Calculation
+Gps
+Defect Zone In database
+C Scan Plotting Data
+Depth Distance Amplityte in ASScan Page Moniter only Gate Hited Values
+
+wAITING FOR mACHINICAL bSTAR cHANGES/update
+
+2. De-coupling logic.
+4. [Critical] Integrate linear encoder.
+
+
+-----------------------------------------------Encoder Debugging-------------------------------------------
+
+-2331 2435
+-2324 2459
+-2317 2463
+
+
+-----------------------------------------------Error Handelling-------------------------------------------
+
+Error Identification
+Type of error 
+Where Who Why  of the error
+
+Rescue Automatic
+To Handel Specific type of error without Manually Restarting the App
+
+Rescue Manually   
+Need the Human Intervation to Resolve error
+
+
+
+Steps 
+
+Pages 
+	Home
+	Setting
+	Bscan
+	ASScan
+Process
+	
+	1. Routing Logic
+		With Connection: The user experiences smooth, uninterrupted routing.
+		Without Connection: If a user attempts to navigate to any page other than the Home page without an active connection, the system will:
+		Block the navigation.
+		Redirect the user to the Home screen.
+		Log a warning alert.
+		
+	2. Connection Failure Handling
+		If the connection to the machine fails, the system will identify the cause and alert the user appropriately:
+		
+		Timeout Error: The machine is likely powered off.
+		Alert User: "Machine is offline. Please turn on the machine."
+		
+		Bind Failure Error: The machine is connected to another program or its port is occupied.
+		Alert User: "Connection failed. Please check if the machine is being used by another application."
+		
+		
+		
+	3. Configuration Failure Handling
+		if the Configuration wont  Get applyed  Change the ui and allow the use to retry 
+		alert to retry it 
+		
+	Inspection
+	Plotting
+	Storage
+	Analysis
+	Reporing
